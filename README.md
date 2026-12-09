@@ -119,7 +119,7 @@ cd ..
 dotnet test --solution PodcastsHosting.slnx
 ```
 
-Tests run on Microsoft Testing Platform v2, selected for the .NET 10 SDK by `global.json`. Generate Cobertura coverage for the regular test project with:
+Tests run on Microsoft Testing Platform v2, selected for the .NET SDK by `global.json`. Generate Cobertura coverage for the regular test project with:
 ```
 dotnet test --project PodcastsHosting.Tests/PodcastsHosting.Tests.csproj \
 	--coverage \
